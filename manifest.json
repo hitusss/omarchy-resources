@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hitusss.resources",
+  "name": "Resources",
+  "version": "1.1.0",
+  "author": "hitusss",
+  "description": "CPU, GPU, RAM and disk usage in the bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Resources", "description": "CPU, GPU, RAM and disk usage", "category": "System", "allowMultiple": false, "defaultSection": "right" }
+}

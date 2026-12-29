@@ -1,0 +1,11 @@
+{
+  "cpu": "CPU",
+  "gpu": "GPU",
+  "ram": "Memory",
+  "disk": "Disk",
+  "disk.mount": "Disk %1",
+  "disk.bar": "%1/%2 GB (%3%)",
+  "used": "%1 of %2 GB",
+  "gpu.memory": "Video memory %1 of %2 GB",
+  "tooltip": "CPU %1% · GPU %2% · Memory %3% · Disk %4%\nRight-click for btop"
+}
